@@ -2,9 +2,9 @@
 
 Program Java berbasis konsol untuk mengelola data barang dan transaksi penjualan minimarket. Menerapkan konsep **Pemrograman Berorientasi Objek** (class, interface, implementasi/polimorfisme, enkapsulasi) dengan database **MySQL** melalui JDBC.
 
-- Nama             : MUHAMMAD AL-FARABY YAZID 
+- Nama              : MUHAMMAD AL-FARABY YAZID 
 - NPM               : 202443502140
-- Mata Kuliah  : Pemrograman Berorientasi Objek (PBO)
+- Mata Kuliah       : Pemrograman Berorientasi Objek (PBO)
 
 ## Struktur Proyek
 
