@@ -64,6 +64,3 @@ Tugas-PBO-AL_FARABY/
    ```
 
    Jika memakai IDE (NetBeans, IntelliJ IDEA, Eclipse, VS Code), tambahkan file `.jar` Connector/J ke library proyek, lalu jalankan `Main`.
-
-
-```
